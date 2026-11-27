@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy | Obsidian Drive Sync</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font: 1.05rem/1.65 system-ui, sans-serif; max-width: 42rem; margin: 4rem auto; padding: 0 1.25rem; }
+    h1, h2 { line-height: 1.2; }
+  </style>
+</head>
+<body>
+  <main>
+    <p><a href="./">Obsidian Drive Sync</a></p>
+    <h1>Privacy policy</h1>
+    <p>This is an owner-only integration. It uses Google Drive's per-file permission to create, read, update, and remove the files it manages in the owner's private Drive. The workflow uses file contents and checksums to mirror and verify notes from the owner's private repository.</p>
+    <p>GitHub Actions runs the sync. The repository's Actions Secret stores the Google authorization used by the workflow. The tool does not sell or share Drive data with any other party. Gemini's separate Drive connection is controlled by the owner in Gemini.</p>
+    <p>The owner can revoke access in their Google Account under third-party connections, disable the workflow in GitHub, and remove the mirrored folder from Drive. This public information site contains only documentation and has no sign-in or analytics code.</p>
+    <h2 id="terms">Terms of use</h2>
+    <p>This tool is for use by its owner. The owner controls which notes are stored in their private repository and may stop the sync or revoke access at any time.</p>
+  </main>
+</body>
+</html>
